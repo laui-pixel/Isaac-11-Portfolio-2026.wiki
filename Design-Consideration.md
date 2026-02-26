@@ -7,21 +7,21 @@ The end users of my portfolio website are potential employers in the digital des
 
 
 ## Requirements
-Website needs to have a easy to read layout and pleasing to the eye. The text and background colours need to contrast, to make it easier to read. Font size needs to be big enough to read, at least 16px. 
 
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - Link to about page
+    - Link to work
+- The website needs to be easy to read
+    - At least 16px font
+    - Good colour scheme contrast to font so can read
+    - Clear structure
+  
+- Website needs to look modern
+    - Pleasing to eye fonts
+    - Has clear headings and paragraphs with images
+    - Pleasing to eye background
 
 ## Implications
 
